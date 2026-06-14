@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "828452942256",
+    "project_id": "flashcard-study-app-839f7",
+    "storage_bucket": "flashcard-study-app-839f7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:828452942256:android:23b3f8aac9bac2bdabe675",
+        "android_client_info": {
+          "package_name": "com.example.my_flutter_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMZOcaJfGoDzOzYdvbIaREYHNcFi5tkzQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
